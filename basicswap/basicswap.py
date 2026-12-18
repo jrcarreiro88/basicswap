@@ -1444,6 +1444,10 @@ class BasicSwap(BaseApp, BSXNetwork, Onion, UIApp):
             from .interface.nmc.nmc import NMCInterface
 
             return NMCInterface(self.coin_clients[coin], self.chain, self)
+        elif coin == Coins.TLBT:
+            from .interface.tlbt.tlbt import TLBTInterface
+
+            return TLBTInterface(self.coin_clients[coin], self.chain, self)
         elif coin == Coins.XMR:
             from .interface.xmr.xmr import XMRInterface
 

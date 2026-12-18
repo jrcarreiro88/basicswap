@@ -131,6 +131,15 @@ const CoinManager = (function() {
             icon: 'Namecoin.png'
         },
         {
+            symbol: 'TLBT',
+            name: 'talonbit',
+            displayName: 'TalonBit',
+            aliases: ['tlbt', 'talonbit'],
+            priceKey: 'talonbit',
+            historicalDays: 30,
+            icon: 'TalonBit.png'
+        },
+        {
             symbol: 'WOW',
             name: 'wownero',
             displayName: 'Wownero',
